@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Red Card</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f2f2f2;
+    }
+
+    .logo{
+      padding:20px;
+    }
+
+    .logo img{
+      width:80px;
+    }
+
+    .main{
+      background:#972b2b;
+      min-height:100vh;
+
+      display:flex;
+      justify-content:space-between;
+
+      padding:70px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    /* LEFT SIDE */
+
+    .left{
+      width:45%;
+      color:white;
+
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .left h1{
+      font-size:90px;
+      margin-bottom:20px;
+      font-weight:bold;
+    }
+
+    .left p{
+      width:80%;
+      line-height:35px;
+      font-size:22px;
+      margin-bottom:40px;
+    }
+
+    .left h2{
+      color:black;
+      font-size:45px;
+      font-weight:bold;
+      line-height:60px;
+    }
+
+    /* RIGHT SIDE */
+
+    .right{
+      width:40%;
+      color:white;
+    }
+
+    .input-box{
+      width:100%;
+      height:60px;
+      background:transparent;
+      border:2px solid white;
+      margin-bottom:15px;
+      padding-left:15px;
+      color:white;
+      font-size:18px;
+      outline:none;
+    }
+
+    .award-title{
+      color:black;
+      font-size:45px;
+      margin-top:20px;
+      margin-bottom:10px;
+      font-weight:bold;
+    }
+
+    .small{
+      font-size:14px;
+      margin-bottom:20px;
+    }
+
+    .check{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      margin:20px 0;
+      font-size:22px;
+    }
+
+    textarea{
+      width:100%;
+      height:90px;
+      background:transparent;
+      border:2px solid white;
+      padding:15px;
+      color:white;
+      resize:none;
+      margin-bottom:20px;
+      outline:none;
+    }
+
+    .btn{
+      width:100%;
+      height:70px;
+      background:white;
+      border:none;
+      font-size:35px;
+      margin-top:20px;
+      cursor:pointer;
+    }
+
+    /* TRIANGLE */
+
+    .triangle{
+      position:absolute;
+      right:0;
+      bottom:0;
+      width:0;
+      height:0;
+      border-left:120px solid transparent;
+      border-top:120px solid transparent;
+      border-bottom:120px solid #f2f2f2;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="logo">
+    <img src="logo.png" alt="">
+  </div>
+
+  <div class="main">
+
+    <!-- LEFT -->
+
+    <div class="left">
+
+      <h1>Submission</h1>
+
+      <p>
+        All details of submissions will be kept strictly private and confidential by Mailman and will not be used for any purpose other than judging Red Card 2018 winners.
+      </p>
+
+      <h2>
+        Applications will close on the 15th December 2017
+      </h2>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right">
+
+      <input type="text" placeholder="Name" class="input-box">
+
+      <input type="email" placeholder="Email Address" class="input-box">
+
+      <input type="text" placeholder="Organisation" class="input-box">
+
+      <h1 class="award-title">Which Award</h1>
+
+      <p class="small">
+        (Please tick and provide details for all of the awards you would like to be nominated for)
+      </p>
+
+      <div class="check">
+        <input type="checkbox">
+        <label>Best Livestream</label>
+      </div>
+
+      <textarea placeholder="Description & Results (max. 150 words)"></textarea>
+
+      <div class="check">
+        <input type="checkbox">
+        <label>Best Tour Campaign</label>
+      </div>
+
+      <textarea placeholder="Description & Results (max. 150 words)"></textarea>
+
+      <div class="check">
+        <input type="checkbox">
+        <label>Best Sponsor Activation</label>
+      </div>
+
+      <textarea placeholder="Description & Results (max. 150 words)"></textarea>
+
+      <button class="btn">
+        ✔ Submission Successful
+      </button>
+
+    </div>
+
+    <div class="triangle"></div>
+
+  </div>
+
+</body>
+</html>
